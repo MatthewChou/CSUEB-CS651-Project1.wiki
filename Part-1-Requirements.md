@@ -31,5 +31,5 @@ SignIn.jsx (line 11), stores login/password and when Enter is clicked, updates t
 
 
 
-# Routing/navigation within the SPA (if appropriate)
+# Routing/navigation within the SPA (if appropriate) NA
 # Responsive layout using Bootstrap
