@@ -23,6 +23,13 @@ Clicking Show sample results sets App’s showResults state to true. App passes 
 
 SignIn.jsx(start line 49) combines LoginForm and CreateAccountForm by composing both their inputs with the shared FormField component.
 
-3. state management
-4. routing/navigation within the SPA (if appropriate)
-5. responsive layout using Bootstrap
+# State Management
+
+In App.jsx (line 13), we define three state values
+
+SignIn.jsx (line 11), stores login/password and when Enter is clicked, updates the stored credentials. Because the original inputs receive their values from React state, they automatically display the new login and password.
+
+
+
+# Routing/navigation within the SPA (if appropriate)
+# Responsive layout using Bootstrap
